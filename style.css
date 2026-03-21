@@ -472,7 +472,11 @@ footer .logo { color: var(--paper); }
   .hero-right { display: none; }
   .hero-left { padding: 6rem 2rem 4rem; }
   #about { grid-template-columns: 1fr; padding: 5rem 2rem; gap: 3rem; }
-  .about-img-wrap { display: none; }
+  .about-img-wrap {
+    display: block;
+    max-width: 100%;
+    margin-top: 2rem;
+  }
   #experience { padding: 5rem 2rem; }
   .skills-grid { grid-template-columns: 1fr; }
   .skills-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
