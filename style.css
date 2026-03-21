@@ -469,7 +469,10 @@ footer .logo { color: var(--paper); }
     z-index: 500; background: var(--paper); border-bottom: 1.5px solid var(--ink);
   }
   #profile { grid-template-columns: 1fr; }
-  .hero-right { display: none; }
+  .hero-right {
+    display: flex;
+    height: 350px;
+  }
   .hero-left { padding: 6rem 2rem 4rem; }
   #about { grid-template-columns: 1fr; padding: 5rem 2rem; gap: 3rem; }
   .about-img-wrap {
