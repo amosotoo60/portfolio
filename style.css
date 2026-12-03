@@ -498,3 +498,21 @@ footer .logo { color: var(--paper); }
   .contact-cards { flex-direction: column; align-items: center; }
   nav { padding: 1rem 1.5rem; }
 }
+
+/* ---- PROJECT CARDS: designed thumbnails + see-all link ---- */
+.project-thumb.thumb-art {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 0.8rem;
+  color: #fff;
+}
+.thumb-art svg { width: 64px; height: 64px; }
+.thumb-art .thumb-caption {
+  font-family: 'Syne', sans-serif; font-size: 0.7rem; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85;
+  text-align: center; padding: 0 1rem;
+}
+.thumb-art .project-tag { background: rgba(13,13,13,0.85); }
+.thumb-lending { background: linear-gradient(135deg, var(--accent4), #4c1d95); }
+.thumb-tracker { background: linear-gradient(135deg, var(--accent3), #0e7490); }
+.project-thumb img { background: #fff; }
+.projects-more { margin-top: 2.5rem; text-align: center; }
