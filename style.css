@@ -359,7 +359,7 @@ nav {
 #projects { padding: 7rem 4rem; }
 .projects-inner { max-width: 1200px; margin: 0 auto; }
 .projects-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 4rem; }
-.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
 
 .project-card {
   background: white; border: 1.5px solid var(--border);
